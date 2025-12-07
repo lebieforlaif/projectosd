@@ -1,0 +1,26 @@
+[Log Setup] Direktori Data_Penting dan Backup_Restore berhasil dibuat. 
+[Log Setup] dokumen_penting.txt berhasil dibuat. 
+[Log Setup] Backup awal berhasil disimpan di Backup_Restore. 
+[Log Setup] Direktori Data_Penting TELAH DIHAPUS. 
+[Log Setup] Proses Setup Selesai. 
+ 
+[Log Recovery] Waktu Mulai Recovery: Sun 12/07/2025  6:44:21.83 
+[Log Recovery] Proses Recovery Selesai. 
+[Log Setup] Direktori Data_Proyek_Asli berhasil dibuat. 
+[Log Setup] Berhasil membuat 5 file data (3 penting, 2 diabaikan). 
+[Log Setup] Proses Setup Selesai. 
+[Log Recovery] Waktu Mulai Backup: Sun 12/07/2025  6:52:07.56 
+[Log Recovery] Direktori backup sementara dibuat. 
+[Log Recovery] File Laporan_Keuangan.pdf berhasil disalin. 
+[Log Recovery] File Kontrak_Proyek.docx berhasil disalin. 
+[Log Recovery] File Notulen_Rapat.docx berhasil disalin. 
+[Log Recovery] Waktu Mulai Backup: Sun 12/07/2025  6:52:09.93 
+[Log Recovery] Direktori backup sementara dibuat. 
+[Log Recovery] File Laporan_Keuangan.pdf berhasil disalin. 
+[Log Recovery] File Kontrak_Proyek.docx berhasil disalin. 
+[Log Recovery] File Notulen_Rapat.docx berhasil disalin. 
+[Log Recovery] Waktu Mulai Backup: Sun 12/07/2025  6:52:14.04 
+[Log Recovery] Direktori backup sementara dibuat. 
+[Log Recovery] File Laporan_Keuangan.pdf berhasil disalin. 
+[Log Recovery] File Kontrak_Proyek.docx berhasil disalin. 
+[Log Recovery] File Notulen_Rapat.docx berhasil disalin. 
